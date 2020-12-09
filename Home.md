@@ -14,5 +14,4 @@ In this document you can find a guide that will help you get started with Vector
 
 ## Contents
 
-* [Quickstart guide](./QuickstartGuide.html)
-* [Scripting API](./ScriptingAPI.html)
+* [Documentation](https://el-falso.github.io/Vectorium/)
